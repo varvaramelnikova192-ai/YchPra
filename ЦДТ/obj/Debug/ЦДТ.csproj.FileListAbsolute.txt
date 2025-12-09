@@ -1,0 +1,32 @@
+C:\Users\varva\Desktop\ЦДТ\bin\Debug\ЦДТ.exe.config
+C:\Users\varva\Desktop\ЦДТ\bin\Debug\ЦДТ.exe
+C:\Users\varva\Desktop\ЦДТ\bin\Debug\ЦДТ.pdb
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.csproj.AssemblyReference.cache
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.CDT.resources
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.Deti.resources
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.Properties.Resources.resources
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.Roditeli.resources
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.csproj.GenerateResource.cache
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.csproj.CoreCompileInputs.cache
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.exe
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.pdb
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.exe.config
+C:\Users\varva\Desktop\ЦДТ\bin\Debug\Центр детского творчества.accdb
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.material.resources
+C:\Users\varva\Desktop\ЦДТ\obj\Debug\ЦДТ.Rasp.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\bin\Debug\Центр детского творчества.accdb
+C:\Users\varva\Desktop\Практика\ЦДТ\bin\Debug\ЦДТ.exe.config
+C:\Users\varva\Desktop\Практика\ЦДТ\bin\Debug\ЦДТ.exe
+C:\Users\varva\Desktop\Практика\ЦДТ\bin\Debug\ЦДТ.pdb
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.csproj.AssemblyReference.cache
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.exe.config
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.CDT.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.Deti.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.Material.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.Properties.Resources.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.Rasp.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.Roditeli.resources
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.csproj.GenerateResource.cache
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.csproj.CoreCompileInputs.cache
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.exe
+C:\Users\varva\Desktop\Практика\ЦДТ\obj\Debug\ЦДТ.pdb
